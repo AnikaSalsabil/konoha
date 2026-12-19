@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KONOHA | HR, Recruitment & Career Support in Bangladesh</title>
+  <meta name="claude:search" content="A bilingual English and Bangla business website for an HR and recruitment service. Visitors read about recruitment, HR setup and career services, view pricing, and send a message or book a call. Green, leafy design with folk-art circular motifs and stitched borders, like a modern startup landing page." />
+  <meta name="description" content="KONOHA helps early-stage businesses in Bangladesh hire the right people and set up essential HR, and helps job seekers build CVs, LinkedIn profiles and interview confidence." />
+  <meta property="og:title" content="KONOHA | Shaping Teams, Seeding Success" />
+  <meta property="og:description" content="Remote-first HR, recruitment and career support for Bangladesh's early-stage businesses and job seekers." />
+  <meta property="og:image" content="assets/logo.png" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Manrope:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="KONOHA home">
+      <img src="assets/logo.png" alt="KONOHA logo" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#business" data-i18n="nav.business">For Businesses</a>
+      <a href="#talent" data-i18n="nav.talent">For Talent</a>
+      <a href="#partner" data-i18n="nav.partner">Founding Partners</a>
+      <a href="#pricing" data-i18n="nav.pricing">Services & Pricing</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="bn">বাং</button>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Book a call</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span><span data-i18n="hero.eyebrow">Remote-first · Bangladesh-focused</span></p>
+      <h1 class="reveal" data-i18n="hero.title">Shaping teams.<br /><span class="grad">Seeding success.</span></h1>
+      <p class="lead reveal" data-i18n="hero.lead">HR and recruitment support for Bangladesh's early-stage businesses, and hands-on career help for the people they want to hire. Built for the beginning, before you need an HR department.</p>
+      <div class="hero-ctas reveal">
+        <a href="#business" class="path-btn">
+          <span class="path-kicker" data-i18n="hero.biz.k">I'm building a business</span>
+          <span class="path-title" data-i18n="hero.biz.t">Hire & set up HR →</span>
+        </a>
+        <a href="#talent" class="path-btn alt">
+          <span class="path-kicker" data-i18n="hero.tal.k">I'm looking for a job</span>
+          <span class="path-title" data-i18n="hero.tal.t">Build my profile →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal" aria-hidden="true">
+      <!-- Alpona-inspired ring -->
+      <svg class="alpona spin" viewBox="0 0 400 400">
+        <defs>
+          <path id="petal" d="M200 40 C 218 80, 218 110, 200 140 C 182 110, 182 80, 200 40 Z" />
+        </defs>
+        <circle cx="200" cy="200" r="190" class="a-line" />
+        <circle cx="200" cy="200" r="172" class="a-dash" />
+        <g class="a-petals">
+          <use href="#petal" transform="rotate(0 200 200)" /><use href="#petal" transform="rotate(30 200 200)" />
+          <use href="#petal" transform="rotate(60 200 200)" /><use href="#petal" transform="rotate(90 200 200)" />
+          <use href="#petal" transform="rotate(120 200 200)" /><use href="#petal" transform="rotate(150 200 200)" />
+          <use href="#petal" transform="rotate(180 200 200)" /><use href="#petal" transform="rotate(210 200 200)" />
+          <use href="#petal" transform="rotate(240 200 200)" /><use href="#petal" transform="rotate(270 200 200)" />
+          <use href="#petal" transform="rotate(300 200 200)" /><use href="#petal" transform="rotate(330 200 200)" />
+        </g>
+        <g class="a-dots">
+          <circle cx="200" cy="18" r="4"/><circle cx="382" cy="200" r="4"/><circle cx="200" cy="382" r="4"/><circle cx="18" cy="200" r="4"/>
+          <circle cx="329" cy="71" r="3"/><circle cx="329" cy="329" r="3"/><circle cx="71" cy="329" r="3"/><circle cx="71" cy="71" r="3"/>
+        </g>
+        <circle cx="200" cy="200" r="70" class="a-line" />
+      </svg>
+      <div class="hero-core">
+        <img src="assets/logo.png" alt="" />
+      </div>
+      <div class="chip c1"><span>🌱</span><b data-i18n="chip.1">Founder-friendly</b></div>
+      <div class="chip c2"><span>🧭</span><b data-i18n="chip.2">Structured hiring</b></div>
+      <div class="chip c3"><span>💼</span><b data-i18n="chip.3">Career-ready talent</b></div>
+    </div>
+  </div>
+  <div class="kantha-rule" aria-hidden="true"></div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why">
+  <div class="container why-inner">
+    <div class="reveal">
+      <p class="section-tag" data-i18n="why.tag">Why KONOHA exists</p>
+      <h2 data-i18n="why.title">Founders shouldn't have to be the HR department too.</h2>
+    </div>
+    <div class="why-text reveal">
+      <p data-i18n="why.p1">In a young business, the founder is often the recruiter, the onboarding team and the payroll clerk, all while trying to build the product. Hiring gets rushed. Paperwork gets skipped. Good people slip through.</p>
+      <p data-i18n="why.p2">KONOHA steps in at exactly that stage: focused, flexible support that helps you build your team and lay down simple HR foundations, without corporate complexity.</p>
+      <blockquote data-i18n="why.quote">"We work with businesses before they need an HR department."</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOR BUSINESS ============ -->
+<section class="business" id="business">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag" data-i18n="biz.tag">KONOHA for Business</p>
+      <h2 data-i18n="biz.title">Two ways we help you grow.</h2>
+      <p class="sub" data-i18n="biz.sub">For Bangladesh-based startups and small teams (usually around 20 people or fewer) without a dedicated HR function.</p>
+    </div>
+
+    <div class="biz-tabs reveal" role="tablist">
+      <button class="tab active" data-tab="recruit" role="tab"><span class="num">01</span><span data-i18n="biz.tab1">Recruitment Support</span></button>
+      <button class="tab" data-tab="hrsetup" role="tab"><span class="num">02</span><span data-i18n="biz.tab2">Startup HR Setup</span></button>
+    </div>
+
+    <div class="tab-panel active" id="panel-recruit">
+      <p class="panel-intro reveal" data-i18n="rec.intro">From "we need someone" to "welcome aboard". We run a clear, structured process so you only spend time on the candidates who fit.</p>
+      <ol class="journey">
+        <li class="reveal"><span class="step">1</span><h4 data-i18n="rec.1t">Hiring requirement discussion</h4><p data-i18n="rec.1d">We clarify the role, business need, skills and experience you really need.</p></li>
+        <li class="reveal"><span class="step">2</span><h4 data-i18n="rec.2t">Job description</h4><p data-i18n="rec.2d">A clear, role-relevant JD written or refined for you.</p></li>
+        <li class="reveal"><span class="step">3</span><h4 data-i18n="rec.3t">Sourcing & job posting</h4><p data-i18n="rec.3d">Targeted candidate attraction through the right channels.</p></li>
+        <li class="reveal"><span class="step">4</span><h4 data-i18n="rec.4t">CV screening & shortlist</h4><p data-i18n="rec.4d">Applicants reviewed against agreed criteria, then a focused shortlist.</p></li>
+        <li class="reveal"><span class="step">5</span><h4 data-i18n="rec.5t">Initial candidate screening</h4><p data-i18n="rec.5d">Structured first calls to check suitability, expectations and availability.</p></li>
+        <li class="reveal"><span class="step">6</span><h4 data-i18n="rec.6t">Interview coordination</h4><p data-i18n="rec.6d">We handle the back-and-forth and scheduling with shortlisted candidates.</p></li>
+        <li class="reveal"><span class="step">7</span><h4 data-i18n="rec.7t">Evaluation summary</h4><p data-i18n="rec.7d">Concise screening notes so you walk into interviews ready to decide.</p></li>
+        <li class="reveal"><span class="step">8</span><h4 data-i18n="rec.8t">Offer coordination</h4><p data-i18n="rec.8d">Support with candidate communication right through to the offer.</p></li>
+      </ol>
+    </div>
+
+    <div class="tab-panel" id="panel-hrsetup">
+      <p class="panel-intro" data-i18n="hr.intro">You have a team, but not much structure yet. We set up the essentials so you can manage people consistently from day one.</p>
+      <div class="kantha-grid">
+        <article class="k-card"><div class="k-ico">📁</div><h4 data-i18n="hr.1t">Employee documentation</h4><p data-i18n="hr.1d">Information forms, document checklists, employee-file structure and joining records.</p></article>
+        <article class="k-card"><div class="k-ico">📝</div><h4 data-i18n="hr.2t">Employment templates</h4><p data-i18n="hr.2d">Offer letter, appointment letter, probation and standard employment templates.</p></article>
+        <article class="k-card"><div class="k-ico">🤝</div><h4 data-i18n="hr.3t">Onboarding</h4><p data-i18n="hr.3d">Joining checklist, first-day process and induction checklist.</p></article>
+        <article class="k-card"><div class="k-ico">🗓️</div><h4 data-i18n="hr.4t">Basic people processes</h4><p data-i18n="hr.4d">Leave requests, attendance tracking, probation tracking and simple review templates.</p></article>
+        <article class="k-card"><div class="k-ico">🚪</div><h4 data-i18n="hr.5t">Exit administration</h4><p data-i18n="hr.5d">Resignation acknowledgement, exit checklist and experience certificate templates.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRINCIPLES ============ -->
+<section class="principles">
+  <div class="container principles-grid">
+    <div class="p-item reveal"><h4 data-i18n="pr.1t">No fake promises</h4><p data-i18n="pr.1d">We don't promise "98% matches" or guaranteed hires. We promise a structured process, honest communication and pre-screened candidates.</p></div>
+    <div class="p-item reveal"><h4 data-i18n="pr.2t">Merit comes first</h4><p data-i18n="pr.2d">Candidate selection is merit-based. Career-support clients never buy preferential access to vacancies.</p></div>
+    <div class="p-item reveal"><h4 data-i18n="pr.3t">Clear scope</h4><p data-i18n="pr.3d">We're practical HR and recruitment support, not a law firm. Legal or compliance questions go to qualified professionals.</p></div>
+  </div>
+</section>
+
+<!-- ============ HOW WE WORK ============ -->
+<section class="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag" data-i18n="how.tag">How we work</p>
+      <h2 data-i18n="how.title">Simple, remote, and fully transparent.</h2>
+    </div>
+    <div class="how-track">
+      <div class="how-step reveal"><span class="how-n">01</span><p data-i18n="how.1">Understand your business and hiring or HR need</p></div>
+      <div class="how-step reveal"><span class="how-n">02</span><p data-i18n="how.2">Agree a clear scope and deliverables</p></div>
+      <div class="how-step reveal"><span class="how-n">03</span><p data-i18n="how.3">Deliver remotely with structured check-ins</p></div>
+      <div class="how-step reveal"><span class="how-n">04</span><p data-i18n="how.4">Track outcomes and document everything</p></div>
+      <div class="how-step reveal"><span class="how-n">05</span><p data-i18n="how.5">Review results and plan the next step</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOUNDING PARTNER ============ -->
+<section class="partner" id="partner">
+  <div class="partner-glow" aria-hidden="true"></div>
+  <div class="container partner-inner">
+    <div class="partner-copy reveal">
+      <p class="section-tag light" data-i18n="fp.tag">Limited · Founding Partner Program</p>
+      <h2 data-i18n="fp.title">Grow with us from day one.</h2>
+      <p data-i18n="fp.p1">We're partnering with a small number of selected early-stage businesses in Bangladesh. For these first engagements, our professional service fee may be waived.</p>
+      <p data-i18n="fp.p2">In return, we ask for something just as valuable: genuine proof of the work we did together.</p>
+      <a href="#contact" class="btn btn-accent" data-i18n="fp.cta">Apply as a Founding Partner</a>
+    </div>
+    <div class="exchange reveal">
+      <div class="ex-col">
+        <h5 data-i18n="fp.weT">KONOHA provides</h5>
+        <p data-i18n="fp.weD">An agreed professional recruitment or HR-support scope, delivered properly.</p>
+      </div>
+      <div class="ex-swap" aria-hidden="true">⇄</div>
+      <div class="ex-col">
+        <h5 data-i18n="fp.youT">You provide, after completion</h5>
+        <ul>
+          <li data-i18n="fp.y1">A service acknowledgement on company letterhead, where appropriate</li>
+          <li data-i18n="fp.y2">An honest testimonial based on your real experience</li>
+          <li data-i18n="fp.y3">Permission for a non-confidential case study, if agreed</li>
+          <li data-i18n="fp.y4">A recommendation or referral, only if genuinely earned</li>
+        </ul>
+      </div>
+      <p class="ex-note" data-i18n="fp.note">We will never ask for a falsely positive review, and confidential company or candidate information is never published without permission.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOR TALENT ============ -->
+<section class="talent" id="talent">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag" data-i18n="tal.tag">KONOHA for Talent</p>
+      <h2 data-i18n="tal.title">Your skills deserve to be seen.</h2>
+      <p class="sub" data-i18n="tal.sub">Not sure how to write your CV, set up LinkedIn or answer "tell me about yourself"? We help Bangladeshi job seekers show up prepared and confident.</p>
+    </div>
+    <div class="talent-grid">
+      <article class="t-card reveal"><span class="t-n">A</span><h4 data-i18n="tal.1t">CV & application support</h4><p data-i18n="tal.1d">CV review, professional CV writing, job-specific tailoring and cover letters that get read.</p></article>
+      <article class="t-card reveal"><span class="t-n">B</span><h4 data-i18n="tal.2t">LinkedIn profile makeover</h4><p data-i18n="tal.2d">Headline, About section, experience, skills and keywords that help recruiters find you.</p></article>
+      <article class="t-card reveal"><span class="t-n">C</span><h4 data-i18n="tal.3t">Interview preparation</h4><p data-i18n="tal.3d">Role-focused prep, mock interviews, answer structure and honest feedback.</p></article>
+      <article class="t-card reveal"><span class="t-n">D</span><h4 data-i18n="tal.4t">Career & job-search guidance</h4><p data-i18n="tal.4d">Clarity on direction, which roles to target, and a job-search plan you can actually follow.</p></article>
+    </div>
+    <p class="ethic reveal" data-i18n="tal.ethic">KONOHA does not sell access to jobs or guarantee employment. Career support is kept fully separate from employer recruitment decisions.</p>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag" data-i18n="pr.tag">Services & pricing</p>
+      <h2 data-i18n="pr.title">Scoped to what you need.</h2>
+      <p class="sub" data-i18n="pr.sub">Every engagement is project-based. Final pricing is shared after a short discovery call.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price-card reveal">
+        <p class="p-for" data-i18n="pc.biz">For businesses</p>
+        <h4 data-i18n="pc.1t">Recruitment Support</h4>
+        <p class="p-price" data-i18n="pc.quote">Price on request</p>
+        <ul><li data-i18n="pc.1a">Per role, end-to-end</li><li data-i18n="pc.1b">JD, sourcing, screening, shortlist</li><li data-i18n="pc.1c">Interview & offer coordination</li></ul>
+        <a href="#contact" class="btn btn-ghost" data-i18n="pc.ask">Get a quote</a>
+      </article>
+      <article class="price-card featured reveal">
+        <span class="badge" data-i18n="pc.badge">Founding Partner</span>
+        <p class="p-for" data-i18n="pc.biz">For businesses</p>
+        <h4 data-i18n="pc.2t">Startup HR Setup</h4>
+        <p class="p-price" data-i18n="pc.quote">Price on request</p>
+        <ul><li data-i18n="pc.2a">Documents & templates</li><li data-i18n="pc.2b">Onboarding & leave workflows</li><li data-i18n="pc.2c">Fee may be waived for selected partners</li></ul>
+        <a href="#contact" class="btn btn-primary" data-i18n="pc.ask">Get a quote</a>
+      </article>
+      <article class="price-card reveal">
+        <p class="p-for" data-i18n="pc.tal">For job seekers</p>
+        <h4 data-i18n="pc.3t">Career Support</h4>
+        <p class="p-price" data-i18n="pc.soon">Packages coming soon</p>
+        <ul><li data-i18n="pc.3a">CV & cover letter</li><li data-i18n="pc.3b">LinkedIn optimisation</li><li data-i18n="pc.3c">Mock interviews & guidance</li></ul>
+        <a href="#contact" class="btn btn-ghost" data-i18n="pc.ask">Get a quote</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-photo reveal">
+      <!-- Replace with founder photo: assets/founder.jpg -->
+      <div class="photo-frame"><span>MS</span></div>
+    </div>
+    <div class="about-copy reveal">
+      <p class="section-tag" data-i18n="ab.tag">Meet the founder</p>
+      <h2>Marziya Sultana</h2>
+      <p class="role" data-i18n="ab.role">HR & Recruitment Professional · Founder, KONOHA</p>
+      <p data-i18n="ab.p1">With 5 years of experience across Bangladesh, international and Australian workplaces, Marziya has run end-to-end recruitment for FinTech, IT, supply chain and operations teams, from Boolean sourcing and screening to interviews, onboarding and HR operations.</p>
+      <p data-i18n="ab.p2">She holds an MBA in Human Resource Management and a BSc in Computer Science & Engineering, so she understands both the people and the technical roles startups need. She founded KONOHA to give early-stage businesses the right team and the right foundations, early.</p>
+      <div class="tags">
+        <span>360° Recruitment</span><span>Technical Hiring</span><span>Boolean Search</span><span>Onboarding</span><span>JobAdder</span><span>BambooHR</span>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/company/konoha-people/posts/" target="_blank" rel="noopener" aria-label="KONOHA on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61576325368133" target="_blank" rel="noopener" aria-label="KONOHA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag" data-i18n="ct.tag">Let's talk</p>
+      <h2 data-i18n="ct.title">Start with a conversation.</h2>
+      <p class="sub" data-i18n="ct.sub">Send a message or book a free discovery call directly in the calendar.</p>
+    </div>
+
+    <div class="contact-switch reveal" role="tablist">
+      <button class="cs-btn active" data-cs="form" data-i18n="ct.tabForm">Send a message</button>
+      <button class="cs-btn" data-cs="cal" data-i18n="ct.tabCal">Book a call</button>
+    </div>
+
+    <div class="contact-card reveal">
+      <!-- Form -->
+      <form id="contactForm" class="cs-panel active" data-panel="form" novalidate>
+        <div class="row">
+          <label><span data-i18n="f.name">Full name</span><input name="name" required autocomplete="name" /></label>
+          <label><span data-i18n="f.email">Email</span><input name="email" type="email" required autocomplete="email" /></label>
+        </div>
+        <div class="row">
+          <label><span data-i18n="f.phone">Phone / WhatsApp</span><input name="phone" type="tel" autocomplete="tel" /></label>
+          <label><span data-i18n="f.who">I am a…</span>
+            <select name="client_type" required>
+              <option value="Business" data-i18n="f.who1">Business / founder</option>
+              <option value="Job seeker" data-i18n="f.who2">Job seeker</option>
+              <option value="Founding Partner applicant" data-i18n="f.who3">Founding Partner applicant</option>
+            </select>
+          </label>
+        </div>
+        <label><span data-i18n="f.service">Service I'm interested in</span>
+          <select name="service">
+            <option data-i18n="f.s1">Recruitment Support</option>
+            <option data-i18n="f.s2">Startup HR Setup</option>
+            <option data-i18n="f.s3">CV & application support</option>
+            <option data-i18n="f.s4">LinkedIn profile</option>
+            <option data-i18n="f.s5">Interview preparation</option>
+            <option data-i18n="f.s6">Career guidance</option>
+            <option data-i18n="f.s7">Not sure yet</option>
+          </select>
+        </label>
+        <label><span data-i18n="f.msg">Tell us a little about your need</span><textarea name="message" rows="5" required></textarea></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="f.send">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- Calendly -->
+      <div class="cs-panel" data-panel="cal">
+        <div id="calendlyMount" class="calendly-mount"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="kantha-rule light" aria-hidden="true"></div>
+  <div class="container footer-inner">
+    <div>
+      <img src="assets/logo.png" alt="KONOHA" class="f-logo" />
+      <p class="f-tag" data-i18n="ft.tag">Shaping Teams, Seeding Success</p>
+    </div>
+    <div class="f-links">
+      <a href="#business" data-i18n="nav.business">For Businesses</a>
+      <a href="#talent" data-i18n="nav.talent">For Talent</a>
+      <a href="#partner" data-i18n="nav.partner">Founding Partners</a>
+      <a href="#contact" data-i18n="nav.cta">Book a call</a>
+    </div>
+    <div>
+      <p class="f-follow" data-i18n="ft.follow">Follow us</p>
+      <div class="socials light">
+        <a href="https://www.linkedin.com/company/konoha-people/posts/" target="_blank" rel="noopener" aria-label="KONOHA on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61576325368133" target="_blank" rel="noopener" aria-label="KONOHA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <p class="f-disclaimer wide" data-i18n="ft.disc">KONOHA provides practical HR and recruitment support and is not a law firm. Matters of Bangladesh labour law, statutory compliance, disputes or legal representation should be reviewed by a qualified professional.</p>
+  <p class="copy">© <span id="year">2026</span> KONOHA · <span data-i18n="ft.loc">Remote-first · Bangladesh</span></p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
